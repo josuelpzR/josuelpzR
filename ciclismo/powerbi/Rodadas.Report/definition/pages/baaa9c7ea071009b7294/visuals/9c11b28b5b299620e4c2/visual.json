@@ -1,0 +1,125 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "9c11b28b5b299620e4c2",
+  "position": {
+    "x": 16,
+    "y": 464,
+    "width": 1246,
+    "height": 244,
+    "z": 500,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Rodadas"
+                    }
+                  },
+                  "Property": "semana"
+                }
+              },
+              "queryRef": "Rodadas.semana",
+              "nativeQueryRef": "semana"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Rodadas"
+                    }
+                  },
+                  "Property": "Salidas"
+                }
+              },
+              "queryRef": "Rodadas.Salidas",
+              "nativeQueryRef": "Salidas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Rodadas"
+                    }
+                  },
+                  "Property": "Distancia km"
+                }
+              },
+              "queryRef": "Rodadas.Distancia km",
+              "nativeQueryRef": "Distancia km"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Rodadas"
+                    }
+                  },
+                  "Property": "Horas"
+                }
+              },
+              "queryRef": "Rodadas.Horas",
+              "nativeQueryRef": "Horas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Rodadas"
+                    }
+                  },
+                  "Property": "Desnivel m"
+                }
+              },
+              "queryRef": "Rodadas.Desnivel m",
+              "nativeQueryRef": "Desnivel m"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Rodadas"
+                    }
+                  },
+                  "Property": "Velocidad km por h"
+                }
+              },
+              "queryRef": "Rodadas.Velocidad km por h",
+              "nativeQueryRef": "Velocidad km por h"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Rodadas"
+                  }
+                },
+                "Property": "semana"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

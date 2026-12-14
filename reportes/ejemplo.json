@@ -1,0 +1,11 @@
+{
+  "mes": "2025-12",
+  "ventas_mxn": 1508142.0,
+  "ventas_pct": -10.8,
+  "pedidos_pct": -12.34,
+  "ticket_pct": 2.65,
+  "devolucion_pp": 0.84,
+  "origen": "reglas",
+  "foco": "volumen",
+  "accion": "Comparar los pedidos por canal y revisar el calendario de promociones."
+}

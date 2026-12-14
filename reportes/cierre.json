@@ -1,0 +1,105 @@
+{
+  "name": "Ventas | Cierre mensual local",
+  "nodes": [
+    {
+      "name": "Prueba manual",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "id": "e900d352-bd32-4942-82b3-99b6d0cc4430",
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "name": "Cierre mensual",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "id": "86ed9972-2f85-4407-8232-c1d1b6441f37",
+      "position": [
+        0,
+        190
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 0 8 1 * *"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Leer indicadores",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "id": "14c06e2d-f02f-4157-a486-13ab44b2b053",
+      "position": [
+        260,
+        80
+      ],
+      "parameters": {
+        "url": "http://127.0.0.1:8765/resumen",
+        "options": {
+          "timeout": 60000
+        }
+      }
+    },
+    {
+      "name": "Redactar informe",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id": "c5a44ce1-9b84-429f-9808-b656d94803fa",
+      "position": [
+        530,
+        80
+      ],
+      "parameters": {
+        "jsCode": "const d = $input.first().json;\nif (!d.mes || !Number.isFinite(d.ventas_mxn) || !d.accion) throw new Error('Faltan indicadores');\nconst monto = new Intl.NumberFormat('es-MX', {style:'currency',currency:'MXN'}).format(d.ventas_mxn);\nconst pct = v => v == null ? 'sin base' : v.toFixed(2) + '%';\nconst texto = [\n  'Cierre de ' + d.mes + ' · Datos simulados',\n  'Ventas netas: ' + monto + ' MXN (' + pct(d.ventas_pct) + ' mensual).',\n  'Cambio en pedidos: ' + pct(d.pedidos_pct) + '. Cambio en ticket: ' + pct(d.ticket_pct) + '.',\n  'Cambio en la tasa de devoluciones: ' + d.devolucion_pp + ' puntos porcentuales.',\n  d.accion,\n  'Criterio: ' + d.origen + '.'\n].join('\\n');\nreturn [{json: {periodo:d.mes, informe:texto}}];"
+      }
+    }
+  ],
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/Mexico_City"
+  },
+  "connections": {
+    "Prueba manual": {
+      "main": [
+        [
+          {
+            "node": "Leer indicadores",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cierre mensual": {
+      "main": [
+        [
+          {
+            "node": "Leer indicadores",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Leer indicadores": {
+      "main": [
+        [
+          {
+            "node": "Redactar informe",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "c32652ebf988b4146104",
+  "position": {
+    "x": 436,
+    "y": 12,
+    "width": 406,
+    "height": 132,
+    "z": 100,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Rodadas"
+                    }
+                  },
+                  "Property": "Velocidad km por h"
+                }
+              },
+              "queryRef": "Rodadas.Velocidad km por h",
+              "nativeQueryRef": "Velocidad km por h"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

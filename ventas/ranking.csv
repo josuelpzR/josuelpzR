@@ -1,0 +1,13 @@
+canal,categoria,neto_mxn,tasa_devolucion_pct,posicion
+App,Cascos,2094000.0,7.85,1
+App,Bolsas,1276500.0,3.84,2
+App,Luces,1196097.0,3.47,3
+App,Guantes,1051611.75,3.78,4
+Marketplace,Cascos,3071687.5,8.99,1
+Marketplace,Bolsas,1832467.5,5.17,2
+Marketplace,Luces,1745310.0,5.76,3
+Marketplace,Guantes,1516361.25,5.96,4
+Web,Cascos,4951687.5,7.78,1
+Web,Bolsas,3213226.5,3.47,2
+Web,Luces,2952012.0,3.49,3
+Web,Guantes,2559261.75,3.4,4

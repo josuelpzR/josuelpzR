@@ -1,0 +1,125 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "d6599b1a9d6bc6a7edb9",
+  "position": {
+    "x": 16,
+    "y": 464,
+    "width": 1246,
+    "height": 244,
+    "z": 500,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pagos"
+                    }
+                  },
+                  "Property": "referencia"
+                }
+              },
+              "queryRef": "Pagos.referencia",
+              "nativeQueryRef": "referencia"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pagos"
+                    }
+                  },
+                  "Property": "estado"
+                }
+              },
+              "queryRef": "Pagos.estado",
+              "nativeQueryRef": "estado"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pagos"
+                    }
+                  },
+                  "Property": "depositos"
+                }
+              },
+              "queryRef": "Pagos.depositos",
+              "nativeQueryRef": "depositos"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pagos"
+                    }
+                  },
+                  "Property": "registros"
+                }
+              },
+              "queryRef": "Pagos.registros",
+              "nativeQueryRef": "registros"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pagos"
+                    }
+                  },
+                  "Property": "Saldo MXN"
+                }
+              },
+              "queryRef": "Pagos.Saldo MXN",
+              "nativeQueryRef": "Saldo MXN"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pagos"
+                    }
+                  },
+                  "Property": "Diferencia absoluta MXN"
+                }
+              },
+              "queryRef": "Pagos.Diferencia absoluta MXN",
+              "nativeQueryRef": "Diferencia absoluta MXN"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Pagos"
+                  }
+                },
+                "Property": "referencia"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "fd41caa8e04a06c59dcc",
+  "position": {
+    "x": 436,
+    "y": 12,
+    "width": 406,
+    "height": 132,
+    "z": 100,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tienda"
+                    }
+                  },
+                  "Property": "Ordenes"
+                }
+              },
+              "queryRef": "Tienda.Ordenes",
+              "nativeQueryRef": "Ordenes"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

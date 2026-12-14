@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "1718b162cf5c5e48481d",
+  "position": {
+    "x": 16,
+    "y": 12,
+    "width": 406,
+    "height": 132,
+    "z": 0,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Rodadas"
+                    }
+                  },
+                  "Property": "Distancia km"
+                }
+              },
+              "queryRef": "Rodadas.Distancia km",
+              "nativeQueryRef": "Distancia km"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

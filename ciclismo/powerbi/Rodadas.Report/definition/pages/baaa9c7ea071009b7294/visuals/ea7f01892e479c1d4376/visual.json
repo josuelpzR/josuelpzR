@@ -1,0 +1,73 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "ea7f01892e479c1d4376",
+  "position": {
+    "x": 646,
+    "y": 154,
+    "width": 616,
+    "height": 300,
+    "z": 400,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Rodadas"
+                    }
+                  },
+                  "Property": "semana"
+                }
+              },
+              "queryRef": "Rodadas.semana",
+              "nativeQueryRef": "semana"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Rodadas"
+                    }
+                  },
+                  "Property": "Velocidad km por h"
+                }
+              },
+              "queryRef": "Rodadas.Velocidad km por h",
+              "nativeQueryRef": "Velocidad km por h"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Rodadas"
+                  }
+                },
+                "Property": "semana"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

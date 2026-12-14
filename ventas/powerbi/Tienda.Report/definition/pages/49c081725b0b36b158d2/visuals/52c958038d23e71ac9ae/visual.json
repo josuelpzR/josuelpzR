@@ -1,0 +1,139 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "52c958038d23e71ac9ae",
+  "position": {
+    "x": 16,
+    "y": 464,
+    "width": 1246,
+    "height": 244,
+    "z": 500,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tienda"
+                    }
+                  },
+                  "Property": "canal"
+                }
+              },
+              "queryRef": "Tienda.canal",
+              "nativeQueryRef": "canal"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tienda"
+                    }
+                  },
+                  "Property": "categoria"
+                }
+              },
+              "queryRef": "Tienda.categoria",
+              "nativeQueryRef": "categoria"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tienda"
+                    }
+                  },
+                  "Property": "Ventas MXN"
+                }
+              },
+              "queryRef": "Tienda.Ventas MXN",
+              "nativeQueryRef": "Ventas MXN"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tienda"
+                    }
+                  },
+                  "Property": "Ordenes"
+                }
+              },
+              "queryRef": "Tienda.Ordenes",
+              "nativeQueryRef": "Ordenes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tienda"
+                    }
+                  },
+                  "Property": "Tasa de devolucion"
+                }
+              },
+              "queryRef": "Tienda.Tasa de devolucion",
+              "nativeQueryRef": "Tasa de devolucion"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tienda"
+                    }
+                  },
+                  "Property": "Ticket MXN"
+                }
+              },
+              "queryRef": "Tienda.Ticket MXN",
+              "nativeQueryRef": "Ticket MXN"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tienda"
+                    }
+                  },
+                  "Property": "Margen"
+                }
+              },
+              "queryRef": "Tienda.Margen",
+              "nativeQueryRef": "Margen"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Tienda"
+                  }
+                },
+                "Property": "canal"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

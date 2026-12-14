@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "ccbf4cdcad2030226f82",
+  "position": {
+    "x": 16,
+    "y": 12,
+    "width": 406,
+    "height": 132,
+    "z": 0,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pagos"
+                    }
+                  },
+                  "Property": "Referencias"
+                }
+              },
+              "queryRef": "Pagos.Referencias",
+              "nativeQueryRef": "Referencias"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

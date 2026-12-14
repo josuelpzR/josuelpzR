@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "a4418539a6c5caa244c1",
+  "position": {
+    "x": 856,
+    "y": 12,
+    "width": 406,
+    "height": 132,
+    "z": 200,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Rodadas"
+                    }
+                  },
+                  "Property": "Desnivel m"
+                }
+              },
+              "queryRef": "Rodadas.Desnivel m",
+              "nativeQueryRef": "Desnivel m"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
